@@ -10,6 +10,7 @@
 
 <body>
     <!-- Header -->
+     <!-- Side bar and Header -->
     <header>
         <div class="menu" onclick="opensidebar()"> ☰ </div>
         <div id="sidebar">
@@ -25,6 +26,7 @@
     </header>
 
     <!-- Main Content Area -->
+     <!-- Task Grid where all task details are stored -->
     <main class="main-container">
         <div class="welcome-banner">
             <h2>Welcome to Todo Pro</h2>
@@ -35,7 +37,7 @@
         </div>
     </main>
 
-    <!-- ADD Symbol -->
+    <!-- ADD New Task Button -->
     <div id="addsymbol" onclick="opennewtaskform()">
         <p>+ New Task</p>
     </div>
@@ -69,6 +71,7 @@
                 </div>
             </div>
 
+            <!-- Submit and close buttons -->
             <div class="modal-actions">
                 <button type="submit" id="submitBtn">✨ Save Task</button>
                 <button type="button" class="cancel-btn" onclick="closenewtaskform()">Cancel</button>
